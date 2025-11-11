@@ -20,3 +20,4 @@ This repository contains my academic database projects, including:
 ---
 
 📌 *All files are publicly accessible. No login required.*
+“If you see a security warning, click the ‘X’ on the right to dismiss it. No macros are used — safe to open.” 
